@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Artefact</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:black;
+color:white;
+}
+
+/* HEADER */
+
+header{
+background:linear-gradient(90deg,#0b0b0b,#1a1a1a);
+padding:30px;
+text-align:center;
+border-bottom:1px solid #333;
+}
+
+header h1{
+font-size:42px;
+letter-spacing:6px;
+color:#eaeaea;
+text-shadow:0 0 8px #00eaff;
+}
+
+header p{
+color:#bbb;
+}
+
+/* MENU */
+
+nav{
+background:#111;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:20px;
+font-size:18px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00eaff;
+}
+
+/* SECTIONS */
+
+section{
+padding:80px 20px;
+text-align:center;
+}
+
+/* HERO */
+
+.hero{
+height:550px;
+background-image:url("fond.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.hero h2{
+font-size:55px;
+text-shadow:0 0 12px #00eaff;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+}
+
+/* UNIVERS */
+
+.univers{
+background:#0c0c0c;
+}
+
+.univers p{
+max-width:700px;
+margin:auto;
+line-height:1.6;
+}
+
+/* COLLECTION */
+
+.collection{
+background:#070707;
+}
+
+.parfums{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:40px;
+margin-top:40px;
+}
+
+.carte{
+background:#121212;
+padding:20px;
+border-radius:12px;
+width:260px;
+border:1px solid #2a2a2a;
+transition:0.4s;
+}
+
+.carte:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #00eaff;
+}
+
+.carte img{
+width:100%;
+border-radius:8px;
+}
+
+.carte h3{
+margin-top:15px;
+}
+
+/* NEBULIZER */
+
+.nebulizer{
+background:linear-gradient(180deg,#000,#0c0c0c);
+border-top:1px solid #333;
+border-bottom:1px solid #333;
+}
+
+.nebulizer h2{
+font-size:40px;
+color:#00eaff;
+text-shadow:0 0 12px #00eaff;
+}
+
+.nebulizer img{
+width:320px;
+margin-top:30px;
+border-radius:10px;
+}
+
+.nebulizer p{
+max-width:700px;
+margin:auto;
+line-height:1.6;
+}
+
+/* CONTACT */
+
+.contact{
+background:#080808;
+}
+
+/* FOOTER */
+
+footer{
+background:#050505;
+padding:30px;
+text-align:center;
+color:#888;
+font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>THE ARTEFACT</h1>
+
+<p>La parfumerie inspirée par l'univers du cinéma</p>
+
+</header>
+
+<nav>
+
+<a href="#accueil">Accueil</a>
+<a href="#univers">Notre univers</a>
+<a href="#collection">Collection</a>
+<a href="#nebulizer">NEBULIZER</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<section class="hero" id="accueil">
+
+<h2>L'expérience olfactive du futur</h2>
+
+<p>
+Bienvenue dans l'univers The Artefact.
+Une marque de parfums inspirée par le cinéma et l'innovation technologique.
+Chaque fragrance raconte une histoire comme une scène de film.
+</p>
+
+</section>
+
+<section class="univers" id="univers">
+
+<h2>Notre univers</h2>
+
+<p>
+The Artefact est une maison de parfum qui s'inspire du cinéma pour créer des expériences sensorielles uniques.
+Chaque parfum représente une atmosphère, une émotion ou un moment cinématographique.
+</p>
+
+<p>
+Notre vision est de mélanger l'élégance du cinéma avec une esthétique futuriste afin de proposer une nouvelle manière de vivre le parfum.
+</p>
+
+</section>
+
+<section class="collection" id="collection">
+
+<h2>Notre collection</h2>
+
+<div class="parfums">
+
+<div class="carte">
+<img src="parfum1.jpg">
+<h3>Midnight Scene</h3>
+<p>Une fragrance intense inspirée des nuits mystérieuses du cinéma.</p>
+</div>
+
+<div class="carte">
+<img src="parfum2.jpg">
+<h3>Silver Screen</h3>
+<p>Un parfum élégant évoquant les grandes premières et les tapis rouges.</p>
+</div>
+
+<div class="carte">
+<img src="parfum3.jpg">
+<h3>Golden Frame</h3>
+<p>Une fragrance luxueuse inspirée des chefs-d'œuvre du cinéma.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="nebulizer" id="nebulizer">
+
+<h2>NEBULIZER</h2>
+
+<p>
+NEBULIZER est la grande innovation de The Artefact.
+Il s'agit d'un parfum connecté nouvelle génération qui combine parfum et technologie.
+</p>
+
+<img src="nebulizer.jpg">
+
+<p>
+Grâce à son système intelligent, NEBULIZER peut adapter l'intensité de la diffusion du parfum en fonction de l'environnement et du moment de la journée.
+Cette innovation offre une expérience sensorielle unique inspirée par les univers futuristes du cinéma de science-fiction.
+</p>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact</h2>
+
+<p>Email : contact@theartefact.com</p>
+
+<p>Instagram : @theartefact</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 The Artefact — Projet scolaire Marketing Digital</p>
+
+</footer>
+
+</body>
+</html>
